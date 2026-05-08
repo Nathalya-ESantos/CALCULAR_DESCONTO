@@ -1,5 +1,5 @@
 import pytest
-from desconto import calcular_desconto
+from desconto.desconto import calcular_desconto
 
 @pytest.mark.parametrize("valor_total, desconto, esperado",
                          [
